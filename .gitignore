@@ -1,0 +1,18 @@
+# Локальная конфигурация с доступами к БД
+config.php
+
+# Логи
+*.log
+logs/
+
+# IDE
+.idea/
+.vscode/
+
+# ОС
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Временные файлы
+*.tmp
